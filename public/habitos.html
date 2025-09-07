@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diário de Hábitos — Saúde na Mão</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="js/habitos.js"></script>
+</head>
+<body>
+  <nav class="container">
+    <div class="brand">Saúde na Ponta do Dedo</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="agendamento.html">Agendamento</a></li>
+      <li><a href="habitos.html">Diário de Hábitos</a></li>
+      <li><a href="guia.html">Guia de Saúde</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Diário de Hábitos</h1>
+      <p>Registre água, sono, alimentação e atividade física. Veja sua evolução semanal.</p>
+    </section>
+
+    <!-- RF03 + RF04: Registro de Hábitos + Gráfico -->
+    <section class="card">
+      <form id="form-habitos" autocomplete="off">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="data" class="form-label">Data</label>
+            <input id="data-habitos" type="date" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label for="agua" class="form-label">Água (copos)</label>
+            <input id="agua" type="number" class="form-control" min="0" max="30" value="0" required>
+          </div>
+          <div class="col-md-6">
+            <label for="sono" class="form-label">Sono (horas)</label>
+            <input id="sono" type="number" class="form-control" min="0" max="24" value="8" required>
+          </div>
+          <div class="col-md-6">
+            <label for="exercicio" class="form-label">Exercício (minutos)</label>
+            <input id="exercicio" type="number" class="form-control" min="0" max="300" value="30" required>
+          </div>
+          <div class="col-md-12">
+            <label for="alimentacao" class="form-label">Alimentação (resumo)</label>
+            <textarea id="alimentacao" class="form-control" rows="2" placeholder="Ex.: frutas, legumes, menos ultraprocessados"></textarea>
+          </div>
+          <div class="col-12 d-flex gap-2 mt-3">
+            <button class="btn btn-success" type="submit">Salvar registro</button>
+            <button class="btn btn-secondary" type="button" id="limpar">Limpar</button>
+          </div>
+        </div>
+      </form>
+      <div id="msg" class="mt-3"></div>
+    </section>
+
+    <section class="card">
+      <h3>Registros recentes</h3>
+      <table class="table" id="tabela-habitos">
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Água</th>
+            <th>Sono</th>
+            <th>Exercício</th>
+            <th>Alimentação</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h3>Evolução (últimos 7 registros)</h3>
+      <canvas id="grafico"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Saúde na Ponta do Dedo — Cuidado em Saúde com acolhimento e vínculo.</p>
+      <p>Integrantes: <span id="integrantes">Eduardo</span></p>
+    </div>
+  </footer>
+</body>
+</html>

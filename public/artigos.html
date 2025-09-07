@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artigos - Saúde na ponta do Dedo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="bg-dark text-white py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <h1 class="h3 m-0">Saúde na ponta do Dedo</h1>
+      <nav class="d-flex gap-3 mt-2 mt-md-0">
+        <a href="index.html" class="text-white text-decoration-none">Início</a>
+        <a href="artigos.html" class="text-white text-decoration-none">Artigos</a>
+        <a href="servicos.html" class="text-white text-decoration-none">Serviços</a>
+        <a href="contato.html" class="text-white text-decoration-none">Contato</a>
+      </nav>
+      <button id="toggle-contrast" class="btn btn-warning btn-sm mt-2 mt-md-0">Alto Contraste</button>
+    </div>
+  </header>
+
+  <main class="container mt-5">
+    <h2 class="mb-4">Artigos e Dicas de Saúde</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead class="table-light">
+          <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Data</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="#" onclick="abrirExplicacao('alimentacao')">Como manter uma alimentação saudável</a></td>
+            <td>Dr. Eduardo</td>
+            <td>2025-01-10</td>
+          </tr>
+          <tr>
+            <td><a href="#" onclick="abrirExplicacao('exercicios')">Exercícios para terceira idade</a></td>
+            <td>Dra. Maria</td>
+            <td>2025-02-15</td>
+          </tr>
+          <tr>
+            <td><a href="#" onclick="abrirExplicacao('hidratacao')">Importância da hidratação</a></td>
+            <td>Dr. Pedro</td>
+            <td>2025-03-05</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <button id="exportar-csv" class="btn btn-primary mt-3">Exportar CSV</button>
+  </main>
+
+  <footer class="bg-dark text-white mt-5 py-4">
+    <div class="container text-center">
+      <div class="mb-3">
+        <a href="https://instagram.com" target="_blank" class="mx-2 text-white"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="https://facebook.com" target="_blank" class="mx-2 text-white"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="mx-2 text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+      </div>
+      <p class="mb-0">Desenvolvido por Eduardo</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/script.js"></script>
+  <script src="assets/artigos-explicacao.js"></script>
+</body>
+</html>
